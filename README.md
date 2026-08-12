@@ -1,6 +1,6 @@
-# The Empower Publishing Engine
+![Banner](docs/images/cms-banner.png)
 
-![Architecture](docs/images/publishing-engine-architecture.png)
+# The Empower Publishing Engine
 
 > A client-owned publishing platform that transforms Google Workspace into a modern headless content management system.
 
@@ -14,6 +14,8 @@ Content is written in familiar Google Docs, managed through Google Sheets, autom
 
 We no longer need to rely on WordPress, databases, CMS licences or be trapped by vendor lock-in.
 No vendor lock-in.
+
+![Architecture](docs/images/publishing-engine-architecture.png)
 
 ---
 
